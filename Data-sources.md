@@ -1,6 +1,8 @@
 # Text corpora of the German language
+
 ## Overviews
 * [from HU Berlin](https://www.linguistik.hu-berlin.de/en/institut-en/professuren-en/korpuslinguistik/links-en/korpora_links)
+
 ## Corpora sites
 * [Verfügbare Deutsche Korpora (gesprochene und geschriebene Texte)](http://www.gl.uni-bayreuth.de/de/download/KORPORA.pdf)
 * [Corpora mit deutschen Texten, Textsammlungen](http://www.mmmann.de/Sprache/corpora-deutsch.html)

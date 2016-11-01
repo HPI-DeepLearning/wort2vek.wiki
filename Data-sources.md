@@ -7,3 +7,7 @@
 * [Verfügbare Deutsche Korpora (gesprochene und geschriebene Texte)](http://www.gl.uni-bayreuth.de/de/download/KORPORA.pdf)
 * [Corpora mit deutschen Texten, Textsammlungen](http://www.mmmann.de/Sprache/corpora-deutsch.html)
 * [Corpora Collection (Leipzig University)](http://corpora.uni-leipzig.de/en)
+* [DWDS Core Corpus](http://www.dwds.de/resource/kerncorpus/)
+* [Deutscher Wortschatz Project](http://wortschatz.uni-leipzig.de/)
+* [IDS-Corpora ](http://www.ids-mannheim.de/kt/corpora.html)
+* [Hamburg Dependency Treebank](http://hdl.handle.net/11022/0000-0000-7FC7-2)

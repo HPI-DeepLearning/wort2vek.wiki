@@ -14,16 +14,16 @@ We're building a training set in the manner of Mikolov et al.
 
 Is not specific to German. We want to use **DBpedia** to obtain many of the following relationships (?).
 
-- [ ] Capitals of German federal states
-- [ ] Country - Capital
-- [ ] Country - Currency
+- [x] Capitals of German federal states
+- [x] Country - Capital
+- [x] Country - Currency
 - [ ] Country - Language
 - [ ] Country - head of state
 - [ ] Country - Demomym
 - [ ] Company - Product
 - [ ] Company - CEO
 - [ ] Famous person - job
-- [ ] Man-Woman
+- [x] Man-Woman
 
 ### Syntactic
 
@@ -31,9 +31,9 @@ Is hard for German:
 
 #### Adjectives
 
-- [ ] Opposites (_groß_ ➝ _klein_)
-- [ ] Positive ➝ Comparative (_groß_ ➝ _größer_)
-- [ ] Positive ➝ Superlative (_groß_ ➝ _größten_)
+- [x] Opposites (_groß_ ➝ _klein_)
+- [x] Positive ➝ Comparative (_groß_ ➝ _größer_)
+- [x] Positive ➝ Superlative (_groß_ ➝ _größten_)
 
 #### Nouns
 

@@ -12,3 +12,4 @@
 * [Deutscher Wortschatz Project](http://wortschatz.uni-leipzig.de/)
 * [IDS-Corpora ](http://www.ids-mannheim.de/kt/corpora.html)
 * [Hamburg Dependency Treebank](http://hdl.handle.net/11022/0000-0000-7FC7-2)
+* [texts from Goethe from the Gutenberg Project](http://www.gutenberg.org/ebooks/author/586)
